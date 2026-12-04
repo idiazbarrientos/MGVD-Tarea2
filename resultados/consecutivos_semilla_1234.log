@@ -1,0 +1,5 @@
+paquetes_leidos=102202137 duracion_observada_us=899927250
+T=10 comparaciones=88 paquetes_cerrados=101055942 actualizaciones=21511521 fraccion_actualizaciones=0.212867
+T=30 comparaciones=28 paquetes_cerrados=98721440 actualizaciones=21496379 fraccion_actualizaciones=0.217748
+T=60 comparaciones=13 paquetes_cerrados=95287278 actualizaciones=21492630 fraccion_actualizaciones=0.225556
+T=120 comparaciones=6 paquetes_cerrados=95287278 actualizaciones=21491015 fraccion_actualizaciones=0.225539

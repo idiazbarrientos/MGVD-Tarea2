@@ -1,0 +1,16 @@
+/build/
+/datos/
+/.venv/
+/entrega/
+/resultados/*.tmp
+/resultados/*.meta
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pcap
+*.pcap.gz
+*.pcapng
+*.pcapng.gz
+*.bin
+.DS_Store
+~$*

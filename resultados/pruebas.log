@@ -1,0 +1,4 @@
+Mediana de |Cji| (1048576 pesos): 1.00065616
+IP única (c=400, k=16384): 408.697893
+Pruebas de pesos, sketch, caché y referencia exacta aprobadas
+Muestra de prueba T=10 s, B=4096 frente a B=0: diferencia relativa 2.32e-16
