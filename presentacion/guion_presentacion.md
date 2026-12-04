@@ -41,7 +41,7 @@ El sketch mantiene k acumuladores. Cada paquete contribuye a ellos con pesos Cau
 
 Con los mismos pesos en las dos ventanas, restar sus sketches equivale a proyectar la diferencia de sus cuentas.
 
-Por la 1-estabilidad, cada componente de esa diferencia se distribuye como una Cauchy estándar multiplicada por L. La mediana de su valor absoluto es uno, así que la mediana de las diferencias absolutas estima L.
+Por la 1-estabilidad, cada componente de esa diferencia se distribuye como una Cauchy estándar multiplicada por L. La Cauchy estándar tiene mediana absoluta uno, por lo que la mediana de nuestras diferencias absolutas estima L.
 
 Usamos la mediana porque los valores extremos hacen inadecuado el promedio. Al aumentar k, la desviación relativa disminuye aproximadamente como uno sobre la raíz de k.
 
