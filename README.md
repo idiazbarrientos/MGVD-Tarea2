@@ -4,7 +4,7 @@ Estimación del cambio de tráfico por IPv4 de destino en las capturas MAWI del 
 
 Ignacio Díaz y Benjamín Puerta · Universidad de Concepción
 
-[Informe](informe/informe.pdf) · [Presentación](presentacion/Tarea2_MGVD.pdf) · [Guion](presentacion/guion_presentacion.md)
+[Informe](informe/informe.pdf) · [Presentación](presentacion/Tarea2_MGVD.pdf) · [Guion PDF](presentacion/guion_presentacion.pdf) · [Guion editable](presentacion/guion_presentacion.md)
 
 ## Dependencias
 
