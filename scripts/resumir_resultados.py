@@ -22,6 +22,17 @@ def escribir(nombre, columnas, filas):
 def main():
     datos = cargar()
     SALIDA.mkdir(exist_ok=True)
+    preparacion = (RAIZ / 'resultados' / 'preparacion_trazas.log').read_text(encoding='utf-8')
+    trazas = []
+    for nombre, cantidad, inicio, fin, duracion in re.findall(
+        r'Traza (\d+)\s+paquetes,primer_ts_us,ultimo_ts_us,duracion_us,primer_destino\s+'
+        r'(\d+),(\d+),(\d+),(\d+),[^\r\n]+', preparacion
+    ):
+        trazas.append([nombre, cantidad, inicio, fin, int(duracion) / 1_000_000])
+    if len(trazas) != 3:
+        raise ValueError('Falta la inspección de alguna de las tres capturas')
+    escribir('trazas.csv', ['captura', 'paquetes_IPv4', 'primer_ts_us', 'ultimo_ts_us',
+                            'duracion_s'], trazas)
     duracion_us = datos['duracion_us']
     intervalos = []
     for periodo in (10, 30, 60, 120):

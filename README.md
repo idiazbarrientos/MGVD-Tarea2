@@ -4,8 +4,6 @@ Estimación del cambio de tráfico por IPv4 de destino en las capturas MAWI del 
 
 Ignacio Díaz y Benjamín Puerta · Universidad de Concepción
 
-[Informe](informe/informe.pdf) · [Presentación](presentacion/Tarea2_MGVD.pdf) · [Guion PDF](presentacion/guion_presentacion.pdf) · [Guion editable](presentacion/guion_presentacion.md)
-
 ## Dependencias
 
 - Compilador C++17, Bash, curl y gzip. Make es opcional.
@@ -24,6 +22,8 @@ En Windows, ejecute los comandos desde Git Bash, use `python` y active `.venv/Sc
 ## Datos
 
 El conversor descarta IPv6 y produce registros little-endian de 24 bytes.
+
+Ubique los tres binarios en `datos/`, con los nombres de la tabla. Si dispone de las capturas comprimidas, déjelas en esa misma carpeta; el script las convierte antes de ejecutar los experimentos. Los archivos que falten se descargan desde MAWI.
 
 | Captura | Archivo comprimido | Binario |
 |---|---|---|
@@ -73,6 +73,20 @@ Las corridas se guardan en `resultados/`, las tablas en `resultados/tablas/` y l
 ```bash
 ./reproducir.sh --resumir
 ```
+
+| Salida | Contenido |
+|---|---|
+| `tablas/trazas.csv` | Paquetes y duración de las tres capturas. |
+| `tablas/verificacion.csv`, `tablas/validacion_cache.csv` | Validación de pesos, caso de una IP y equivalencia del caché. |
+| `tablas/intervalos.csv` | Duración, cantidad de intervalos y comparaciones Q−2. |
+| `tablas/precision_memoria.csv` | Error medio, P95, desviación estándar y memoria por T/k. |
+| `r_consecutivos.png` | Cuatro paneles de r exacto y estimado con las cinco semillas. |
+| `tablas/cache.csv` | Llamadas a Actualizar, fracción y throughput por B. |
+| `tablas/ventanas_dias.csv`, `tablas/totales_dias.csv` | Distancias por ventana y entre capturas completas. |
+| `tablas/comparaciones_r.csv` | Comparación entre días, semillas distintas e intervalos consecutivos. |
+| `tablas/destinos.csv` | Cinco destinos de mayor contribución y sus firmas modales. |
+
+Las rutas de esta tabla son relativas a `resultados/`. Los registros `.log` conservan los contadores y los parámetros de cada corrida. Las mediciones guardadas se obtuvieron el 22 de noviembre de 2026; el throughput puede variar al repetirlas en otro equipo.
 
 ## Programas y scripts
 
